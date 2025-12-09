@@ -1,0 +1,4 @@
+bcrypt
+pytest
+streamlit
+pandas
